@@ -1,0 +1,31 @@
+# Large climate data files (too big for GitHub)
+data/environmental/climate/
+data/environmental/*.tif
+data/processed/*.tif
+outputs/*.tif
+wc2.1_2.5m_bio.zip
+
+# Raw GBIF data (large + can be re-downloaded)
+data/raw/*.csv
+data/raw/*.zip
+
+# Keep small processed data but ignore large rasters
+# (background_points and occurrences_cleaned are small enough to keep)
+
+# R artifacts
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj.user
+
+# Model files (large, can be regenerated)
+outputs/models/*.rds
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*~
+*.tmp
